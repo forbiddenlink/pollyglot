@@ -7,7 +7,7 @@
     <script>document.documentElement.classList.add('js');</script>
     <meta name="description" content="Translate text across 20 languages with PollyGlot AI. Use voice input, text-to-speech, history, favorites, pronunciation guides, and tone controls in one app.">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#193c32">
+    <meta name="theme-color" content="#f2b705">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="PollyGlot">
@@ -17,11 +17,11 @@
     <meta property="og:description" content="Translate across 20 languages with voice input, pronunciation, history, and favorites.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://pollyglot-topaz.vercel.app/">
-    <meta property="og:image" content="https://pollyglot-topaz.vercel.app/assets/parrot-512.png">
+    <meta property="og:image" content="https://pollyglot-topaz.vercel.app/assets/entry-card.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="PollyGlot AI Translation App">
     <meta name="twitter:description" content="AI translation with tone control, speech features, and saved history.">
-    <meta name="twitter:image" content="https://pollyglot-topaz.vercel.app/assets/parrot-512.png">
+    <meta name="twitter:image" content="https://pollyglot-topaz.vercel.app/assets/entry-card.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="index.css">
@@ -29,7 +29,7 @@
     <link rel="manifest" href="manifest.json">
     <link rel="icon" href="assets/parrot-192.png" type="image/png">
     <link rel="apple-touch-icon" href="assets/parrot-192.png">
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:wght@800&family=Noto+Sans+Arabic:wght@500;700&family=Noto+Sans+Devanagari:wght@500;700&family=Noto+Sans+Hebrew:wght@500;700&family=Noto+Sans+JP:wght@700&family=Noto+Sans+KR:wght@500;700&family=Noto+Sans+SC:wght@500;700&family=Noto+Sans+Thai:wght@500;700&display=swap" rel="stylesheet">
 </head>
 <body class="workspace-page">
     <a class="skip-link" href="#translator">Skip to translator</a>
@@ -41,7 +41,6 @@
         <header class="workspace-intro">
             <div class="header-content">
                 <div class="header-left">
-                    <span class="pill">AI-powered translation · 20 languages</span>
                     <h1>A world of words.<br>A little closer.</h1>
                     <p class="subtitle">Find the right words. Hear them. Make them yours.</p>
                 </div>
@@ -50,11 +49,13 @@
                         <svg class="icon" viewBox="0 0 24 24">
                             <path fill="currentColor" d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/>
                         </svg>
+                        <span class="tool-label">Fullscreen</span>
                     </button>
                     <button type="button" class="settings-toggle" aria-label="Open settings" title="Settings">
                         <svg class="icon" viewBox="0 0 24 24">
                             <path fill="currentColor" d="M19.14,12.94c0.04-0.3,0.06-0.61,0.06-0.94c0-0.32-0.02-0.64-0.07-0.94l2.03-1.58c0.18-0.14,0.23-0.41,0.12-0.61 l-1.92-3.32c-0.12-0.22-0.37-0.29-0.59-0.22l-2.39,0.96c-0.5-0.38-1.03-0.7-1.62-0.94L14.4,2.81c-0.04-0.24-0.24-0.41-0.48-0.41 h-3.84c-0.24,0-0.43,0.17-0.47,0.41L9.25,5.35C8.66,5.59,8.12,5.92,7.63,6.29L5.24,5.33c-0.22-0.08-0.47,0-0.59,0.22L2.74,8.87 C2.62,9.08,2.66,9.34,2.86,9.48l2.03,1.58C4.84,11.36,4.8,11.69,4.8,12s0.02,0.64,0.07,0.94l-2.03,1.58 c-0.18,0.14-0.23,0.41-0.12,0.61l1.92,3.32c0.12,0.22,0.37,0.29,0.59,0.22l2.39-0.96c0.5,0.38,1.03,0.7,1.62,0.94l0.36,2.54 c0.05,0.24,0.24,0.41,0.48,0.41h3.84c0.24,0,0.44-0.17,0.47-0.41l0.36-2.54c0.59-0.24,1.13-0.56,1.62-0.94l2.39,0.96 c0.22,0.08,0.47,0,0.59-0.22l1.92-3.32c0.12-0.22,0.07-0.47-0.12-0.61L19.14,12.94z M12,15.6c-1.98,0-3.6-1.62-3.6-3.6 s1.62-3.6,3.6-3.6s3.6,1.62,3.6,3.6S13.98,15.6,12,15.6z"/>
                         </svg>
+                        <span class="tool-label">Settings</span>
                     </button>
                     <button type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
                         <svg class="icon sun-icon" viewBox="0 0 24 24">
@@ -64,32 +65,31 @@
                         <svg class="icon moon-icon" viewBox="0 0 24 24">
                             <path fill="currentColor" d="M21.53 15.93c-.16-.27-.61-.69-1.73-.49a8.46 8.46 0 01-1.88.13 8.409 8.409 0 01-5.91-2.82 8.068 8.068 0 01-1.44-8.66c.44-1.01.13-1.54-.09-1.76s-.77-.55-1.83-.11a10.318 10.318 0 00-6.32 10.21 10.475 10.475 0 007.04 8.99 10 10 0 002.89.55c.16.01.32.02.48.02a10.5 10.5 0 008.47-4.27c.67-.93.49-1.519.32-1.79z"/>
                         </svg>
+                        <span class="tool-label">Theme</span>
                     </button>
                     <button type="button" class="history-toggle" aria-label="Toggle translation history" title="History">
                         <svg class="icon" viewBox="0 0 24 24">
                             <path fill="currentColor" d="M13 3a9 9 0 0 0-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.954 8.954 0 0 0 13 21a9 9 0 0 0 0-18zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/>
                         </svg>
+                        <span class="tool-label">History</span>
                     </button>
                 </div>
                 <aside class="route" aria-label="Hello in three languages">
-                    <div class="route-bar"><span>One word, three languages</span><span>Play where your browser has a voice</span></div>
+                    <div class="route-bar"><span>[ One word, three languages ]</span><span>Play where your browser has a voice</span></div>
                     <div class="route-src">
-                        <div><span class="route-code" aria-hidden="true">EN</span><p class="route-word" lang="en">Hello</p><p class="route-name">English</p></div>
-                        <span class="route-line" aria-hidden="true"></span>
+                        <p class="route-word" lang="en">Hello</p>
+                        <p class="route-name"><span class="route-code" aria-hidden="true">EN</span> English <span class="entry-pos">[interjection]</span></p>
                     </div>
                     <ol class="route-legs" aria-label="Translations of Hello">
-                        <li class="leg" data-hero-lang="es" style="--leg: var(--macaw-red); --on-leg: var(--on-red);">
-                            <span class="leg-code" aria-hidden="true">ES</span>
+                        <li class="leg" data-hero-lang="es">
                             <div><p class="leg-word" lang="es">Hola</p><p class="leg-meta">Spanish</p></div>
                             <button type="button" class="hero-play" aria-label="Hear the Spanish phrase" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg></button>
                         </li>
-                        <li class="leg" data-hero-lang="fr" style="--leg: var(--macaw-blue); --on-leg: var(--on-blue);">
-                            <span class="leg-code" aria-hidden="true">FR</span>
+                        <li class="leg" data-hero-lang="fr">
                             <div><p class="leg-word" lang="fr">Bonjour</p><p class="leg-meta">French</p></div>
                             <button type="button" class="hero-play" aria-label="Hear the French phrase" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg></button>
                         </li>
-                        <li class="leg" data-hero-lang="ja" style="--leg: var(--macaw-yellow); --on-leg: var(--on-yellow);">
-                            <span class="leg-code" aria-hidden="true">JA</span>
+                        <li class="leg" data-hero-lang="ja">
                             <div><p class="leg-word" lang="ja">こんにちは</p><p class="leg-meta">Japanese <span class="leg-say">konnichiwa</span></p></div>
                             <button type="button" class="hero-play" aria-label="Hear the Japanese phrase" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg></button>
                         </li>
@@ -374,6 +374,7 @@
                         </div>
                     </div>
                     <div class="text-container output-container">
+                        <p class="entry-tone" aria-hidden="true"></p>
                         <div class="text-output" dir="auto" aria-label="Translation result" role="region" tabindex="0"></div>
                         <div class="output-actions">
                             <button type="button" class="speak-btn output-speak" aria-label="Speak translated text">
@@ -393,7 +394,7 @@
                             </button>
                         </div>
                         <div class="pronunciation-guide" style="display: none;">
-                            <span class="pronunciation-label">Pronunciation:</span>
+                            <span class="pronunciation-label">Say it</span>
                             <span class="pronunciation-text"></span>
                         </div>
                         <!-- TTS Controls -->
@@ -437,7 +438,6 @@
             <div class="workspace-tools"><button type="button" class="text-link-button" id="import-text">Import a .txt file</button><input type="file" id="text-file" accept=".txt,text/plain" hidden><button type="button" class="text-link-button" id="download-text">Download translation</button><button type="button" class="text-link-button" id="shortcut-help">Keyboard shortcuts</button><span class="draft-note" id="draft-note">Draft stays in this browser</span></div>
             <p class="connection-status" id="connection-status" tabindex="-1" role="status" hidden>You're offline. Saved phrases are available; new translations need a connection.</p>
             <section class="phrase-library" aria-labelledby="phrase-heading"><div><span class="eyebrow">A place to start</span><h2>Good words to have.</h2><p>For wherever the conversation takes you.</p></div><div><div class="phrase-tabs" role="group" aria-label="Phrase categories"><button class="phrase-tab" type="button" data-category="everyday" aria-pressed="true">Everyday</button><button class="phrase-tab" type="button" data-category="travel" aria-pressed="false">Travel</button><button class="phrase-tab" type="button" data-category="dining" aria-pressed="false">Dining</button><button class="phrase-tab" type="button" data-category="work" aria-pressed="false">At work</button></div><div class="phrase-list" id="phrase-list"></div></div></section>
-            <section class="feature-strip" aria-label="Make the most of PollyGlot"><article><span class="feature-number">01 / SAY IT YOUR WAY</span><h3>The right words. The right tone.</h3><p>Keep it neutral, make it formal, or go casual. Choose the tone that fits your conversation.</p></article><article><span class="feature-number">02 / HEAR THE DIFFERENCE</span><h3>Go from reading to speaking.</h3><p>Listen to your translation, explore pronunciation, and practice saying it out loud.</p></article><article><span class="feature-number">03 / KEEP WHAT MATTERS</span><h3>A phrase worth remembering.</h3><p>Save useful translations to your history or favorites. Find them again, right in this browser.</p></article></section>
         </main>
 
         <!-- Pronunciation Practice Section -->
@@ -672,5 +672,6 @@
     <script src="script.js"></script>
     <script src="site.js"></script>
     <script src="hero-phrase.js"></script>
+    <script src="phrasebook.js"></script>
 </body>
 </html>
