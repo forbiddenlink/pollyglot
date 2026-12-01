@@ -607,9 +607,8 @@ async function handleTranslation() {
             alternativesSection.style.display = 'none';
         }
 
-        // Fetch pronunciation for non-Latin scripts
-        const nonLatinLangs = ['zh', 'ja', 'ko', 'ar', 'hi', 'ru', 'th', 'el', 'he'];
-        if (nonLatinLangs.includes(selectedTargetLang) && translationText.length <= 500) {
+        // Every target language gets a pronunciation line, Latin scripts included
+        if (translationText.length <= 500) {
             fetchPronunciation(translationText, requestVersion);
         } else {
             pronunciationGuide.style.display = 'none';

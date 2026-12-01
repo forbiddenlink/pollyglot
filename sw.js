@@ -1,5 +1,5 @@
 // Service Worker for PollyGlot PWA
-const CACHE_NAME = 'pollyglot-v9';
+const CACHE_NAME = 'pollyglot-v10';
 const urlsToCache = [
   '/',
   '/index.html',
@@ -7,6 +7,8 @@ const urlsToCache = [
   '/site.css',
   '/site.js',
   '/hero-phrase.js',
+  '/phrasebook.js',
+  '/assets/entry-card.png',
   '/script.js',
   '/lib/server-stt.js',
   '/lib/share-link.js',
