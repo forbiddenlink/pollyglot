@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.2](https://github.com/forbiddenlink/pollyglot/compare/v1.6.1...v1.6.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update non-major (automerge) ([#136](https://github.com/forbiddenlink/pollyglot/issues/136)) ([c91b8bc](https://github.com/forbiddenlink/pollyglot/commit/c91b8bc982a05de336c0554afe5985d22d8776ea))
+
 ## [1.6.1](https://github.com/forbiddenlink/pollyglot/compare/v1.6.0...v1.6.1) (2026-11-27)
 
 
