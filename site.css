@@ -68,6 +68,7 @@ a { color: inherit; text-underline-offset: 4px; }
 .toast.warning { background: #f2ca7e; color: #193c32; }
 [hidden] { display: none !important; }
 .skip-link { position: fixed; z-index: 9999; top: 8px; left: 16px; padding: 12px 20px; background: var(--forest); color: var(--paper); transform: translateY(-160%); }
+.skip-link:not(:focus) { left: -9999px; }
 .skip-link:focus { transform: none; }
 .skip-link, .info-page a.skip-link { color: var(--paper); }
 .site-header { max-width: none; margin: 0; padding: 14px max(24px,calc((100% - 1200px) / 2)); display: flex; align-items: center; gap: 32px; background: var(--cover); color: var(--on-cover); border-bottom: 0; }
@@ -130,7 +131,7 @@ a { color: inherit; text-underline-offset: 4px; }
 /* The translation is the headword. */
 .entry-tone { display: none; margin: 0 0 6px; font: 500 12px/1.5 var(--font-mono); letter-spacing: .08em; color: var(--muted); }
 .output-section:has(.text-output:not(:empty)) .entry-tone { display: block; }
-.text-output:not(:empty) { font: 800 clamp(28px,2.6vw,38px)/1.25 var(--font-entry); color: var(--ink); text-decoration: underline; text-decoration-color: var(--cover); text-decoration-thickness: 5px; text-underline-offset: 7px; animation: headword-in .16s ease-out; }
+.text-output:not(:empty) { font: 800 clamp(28px,2.6vw,38px)/1.6 var(--font-entry); color: var(--ink); text-decoration: underline; text-decoration-color: var(--cover); text-decoration-thickness: 4px; text-underline-offset: 5px; text-decoration-skip-ink: none; animation: headword-in .16s ease-out; }
 .text-output:lang(ar) { font-family: 'Noto Sans Arabic', var(--font-entry); }
 .text-output:lang(he) { font-family: 'Noto Sans Hebrew', var(--font-entry); }
 .text-output:lang(hi) { font-family: 'Noto Sans Devanagari', var(--font-entry); }
@@ -405,7 +406,7 @@ body.fullscreen .site-header, body.fullscreen .workspace-intro, body.fullscreen 
     .input-section .text-container { min-height: 0; }
     .text-input { min-height: 120px; height: 120px; padding-bottom: 8px; }
     .middle-controls > .formality-selector { margin: 12px 16px 0; }
-    .text-output:not(:empty) { font-size: 28px; }
+    .text-output:not(:empty) { font-size: 28px; line-height: 1.7; }
     .formality-select { width: auto; min-width: 110px; }
     .middle-controls > .swap-lang-btn { margin: 0 16px 12px; }
     .keyboard-shortcuts { display: none; }
