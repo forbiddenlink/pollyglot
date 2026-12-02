@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.3](https://github.com/forbiddenlink/pollyglot/compare/v1.6.2...v1.6.3) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** upgrade Upstash SDKs for security advisories ([#139](https://github.com/forbiddenlink/pollyglot/issues/139)) ([67e67f4](https://github.com/forbiddenlink/pollyglot/commit/67e67f4525114a4d6a54999fb15dd1250e6db51f))
+
 ## [1.6.2](https://github.com/forbiddenlink/pollyglot/compare/v1.6.1...v1.6.2) (2026-12-01)
 
 
