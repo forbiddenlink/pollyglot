@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.6.4](https://github.com/forbiddenlink/pollyglot/compare/v1.6.3...v1.6.4) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** raise mongoose override floor to the patched release ([#145](https://github.com/forbiddenlink/pollyglot/issues/145)) ([2dc67fd](https://github.com/forbiddenlink/pollyglot/commit/2dc67fd8edca011f0ac5073107a1b95073bac74b))
+* **release:** request workflows permission on the release app token ([#143](https://github.com/forbiddenlink/pollyglot/issues/143)) ([617a92a](https://github.com/forbiddenlink/pollyglot/commit/617a92ae67b9bf1d5f6f3372442c57fa96e52099))
+
 ## [1.6.3](https://github.com/forbiddenlink/pollyglot/compare/v1.6.2...v1.6.3) (2026-12-01)
 
 
