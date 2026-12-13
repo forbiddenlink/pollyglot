@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.6.5](https://github.com/forbiddenlink/pollyglot/compare/v1.6.4...v1.6.5) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** move mongoose override to 9.x to clear mongodb and mongoose alerts ([#147](https://github.com/forbiddenlink/pollyglot/issues/147)) ([5d224ed](https://github.com/forbiddenlink/pollyglot/commit/5d224ed0a57927cdcc80c031ce07907f31505b6c))
+* **ui:** fully hide the empty toast pill when it has the hidden class ([#149](https://github.com/forbiddenlink/pollyglot/issues/149)) ([6ec0be7](https://github.com/forbiddenlink/pollyglot/commit/6ec0be76558dac371e80b4145c57ac607858a7ac))
+
 ## [1.6.4](https://github.com/forbiddenlink/pollyglot/compare/v1.6.3...v1.6.4) (2026-12-07)
 
 
