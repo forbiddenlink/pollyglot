@@ -1353,6 +1353,8 @@ h3 {
     opacity: 0;
     transform: translate(-50%, 100%);
     pointer-events: none;
+    visibility: hidden;
+    animation: none;
 }
 
 .toast.success {
