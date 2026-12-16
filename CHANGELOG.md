@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.7.0](https://github.com/forbiddenlink/pollyglot/compare/v1.6.5...v1.7.0) (2026-12-16)
+
+
+### Features
+
+* **seo:** add llms.txt for AI search ([#150](https://github.com/forbiddenlink/pollyglot/issues/150)) ([bc047d3](https://github.com/forbiddenlink/pollyglot/commit/bc047d3626fe0d7434ad331eb47abe3ec617a205))
+
+
+### Bug Fixes
+
+* **deps:** patch vite and semver advisories ([#152](https://github.com/forbiddenlink/pollyglot/issues/152)) ([7b4e6f2](https://github.com/forbiddenlink/pollyglot/commit/7b4e6f281d75c054b9162d8a7bb1f869d7e8c5e5))
+
 ## [1.6.5](https://github.com/forbiddenlink/pollyglot/compare/v1.6.4...v1.6.5) (2026-12-13)
 
 
