@@ -1,0 +1,14 @@
+# PollyGlot
+
+> An AI translation web app that translates between 20 languages with language detection, pronunciation guides, alternative phrasings and text-to-speech.
+
+PollyGlot is a vanilla JavaScript and Express app that uses OpenAI's GPT-4o-mini for translation. It offers a formality selector, favorites, a local translation history with CSV export, voice input and server-side text-to-speech with a browser fallback.
+
+## App
+- [PollyGlot translator](https://pollyglot-topaz.vercel.app/): translate text between 20 languages
+- [About](https://pollyglot-topaz.vercel.app/about): what PollyGlot is, how it works and who built it
+- [Contact](https://pollyglot-topaz.vercel.app/contact): how to get in touch
+
+## Optional
+- [Source code on GitHub](https://github.com/forbiddenlink/pollyglot): repository, features and setup instructions
+- [Privacy policy](https://pollyglot-topaz.vercel.app/privacy-policy): how the site handles data
