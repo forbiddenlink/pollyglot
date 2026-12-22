@@ -63,6 +63,6 @@
       "effect@3": ">=3.22.1 <4"
     }
   },
-  "version": "1.7.0",
+  "version": "1.7.1",
   "packageManager": "pnpm@10.34.9"
 }
