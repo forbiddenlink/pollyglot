@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.7.1](https://github.com/forbiddenlink/pollyglot/compare/v1.7.0...v1.7.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump next to 16.5.3 (Dec 15 security release) ([#156](https://github.com/forbiddenlink/pollyglot/issues/156)) ([5d5a036](https://github.com/forbiddenlink/pollyglot/commit/5d5a036e12529aa00ec950fee7c1d72d1906f732))
+* **deps:** move parse5 to 8.1.1 for GHSA-wp8c-jm64-5g84 ([#158](https://github.com/forbiddenlink/pollyglot/issues/158)) ([208df38](https://github.com/forbiddenlink/pollyglot/commit/208df38d850a02606fb66420ebd92cfcf549c5b0))
+
 ## [1.7.0](https://github.com/forbiddenlink/pollyglot/compare/v1.6.5...v1.7.0) (2026-12-16)
 
 
