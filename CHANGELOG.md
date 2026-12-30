@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.2](https://github.com/forbiddenlink/pollyglot/compare/v1.7.1...v1.7.2) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** raise mongoose floor to patched 9.13.5 ([#161](https://github.com/forbiddenlink/pollyglot/issues/161)) ([e81e92f](https://github.com/forbiddenlink/pollyglot/commit/e81e92fc027bb91183b34abc4bfe20ff0da4702e))
+
 ## [1.7.1](https://github.com/forbiddenlink/pollyglot/compare/v1.7.0...v1.7.1) (2026-12-22)
 
 
