@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.3](https://github.com/forbiddenlink/pollyglot/compare/v1.7.2...v1.7.3) (2026-12-31)
+
+
+### Bug Fixes
+
+* send support mail to an address we control ([#164](https://github.com/forbiddenlink/pollyglot/issues/164)) ([f571584](https://github.com/forbiddenlink/pollyglot/commit/f571584aee6130fb9f5af0204a5124a9626e2e74))
+
 ## [1.7.2](https://github.com/forbiddenlink/pollyglot/compare/v1.7.1...v1.7.2) (2026-12-30)
 
 
