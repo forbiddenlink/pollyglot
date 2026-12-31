@@ -79,7 +79,7 @@ a { color: inherit; text-underline-offset: 4px; }
 .site-nav a { font-size: 13px; font-weight: 600; text-decoration: none; }
 .site-nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 3px; }
 .site-nav a:hover, .site-footer a:hover { text-decoration: underline; }
-.nav-note { border-left: 1px solid var(--line); padding-left: 24px; color: var(--muted); font-size: 12px; }
+.nav-note { border-left: 1px solid var(--line); padding-left: 24px; color: var(--on-cover); font-size: 12px; }
 .eyebrow { font: 500 11px/1.5 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .container { max-width: 1200px; width: calc(100% - 48px); margin: 0 auto; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: transparent; overflow: visible; backdrop-filter: none; animation: none; gap: 0; }
 .workspace-intro { margin: 0; padding: 40px 0 32px; border: 0; position: relative; }

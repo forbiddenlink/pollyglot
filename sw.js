@@ -1,5 +1,5 @@
 // Service Worker for PollyGlot PWA
-const CACHE_NAME = 'pollyglot-v10';
+const CACHE_NAME = 'pollyglot-v11';
 const urlsToCache = [
   '/',
   '/index.html',
