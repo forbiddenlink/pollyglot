@@ -113,6 +113,6 @@ describe('service worker', () => {
   it('precaches phrasebook.js and moves to the next cache version', () => {
     const sw = read('sw.js')
     expect(sw).toContain("'/phrasebook.js'")
-    expect(sw).toContain("'pollyglot-v10'")
+    expect(sw).toContain("'pollyglot-v11'")
   })
 })

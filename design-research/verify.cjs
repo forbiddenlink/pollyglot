@@ -137,7 +137,7 @@ const fs = require('node:fs');
                 await page.locator('#contact-browser').fill('Chrome test browser');
                 await page.locator('#contact-topic').selectOption('feedback');
                 await page.getByRole('button', { name: 'Prepare email' }).click();
-                check('Contact prepares a correctly addressed email without sending', (await page.locator('#prepared-email').getAttribute('href')).startsWith('mailto:feedback@pollyglot.app?subject='));
+                check('Contact prepares a correctly addressed email without sending', (await page.locator('#prepared-email').getAttribute('href')).startsWith('mailto:pollyglot@elizabethannstein.com?subject=PollyGlot%20feedback'));
                 await page.screenshot({ path: 'design-research/screenshots/after/contact-success.png', fullPage: true });
                 await page.locator('#contact-subject').fill('Edited issue');
                 check('Editing contact details invalidates the prepared email', !(await page.locator('#prepared-email').isVisible()));

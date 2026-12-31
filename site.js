@@ -31,10 +31,9 @@
                     prepared.hidden = true;
                     return;
                 }
-                const recipients = { support: 'support@pollyglot.app', feedback: 'feedback@pollyglot.app', security: 'security@pollyglot.app' };
-                const recipient = recipients[document.getElementById('contact-topic').value];
+                const topic = document.getElementById('contact-topic').value;
                 const browser = document.getElementById('contact-browser').value.trim();
-                prepared.href = `mailto:${recipient}?subject=${encodeURIComponent(`PollyGlot: ${subject}`)}&body=${encodeURIComponent(message + (browser ? `\n\nBrowser and device: ${browser}` : ''))}`;
+                prepared.href = `mailto:pollyglot@elizabethannstein.com?subject=${encodeURIComponent(`PollyGlot ${topic}: ${subject}`)}&body=${encodeURIComponent(message + (browser ? `\n\nBrowser and device: ${browser}` : ''))}`;
                 prepared.hidden = false;
                 status.textContent = 'Your email is ready to open. Review it in your email app before sending.';
             });
