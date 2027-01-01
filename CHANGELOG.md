@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.4](https://github.com/forbiddenlink/pollyglot/compare/v1.7.3...v1.7.4) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** put the Trigger.dev SDK on the build package's version ([#168](https://github.com/forbiddenlink/pollyglot/issues/168)) ([a139017](https://github.com/forbiddenlink/pollyglot/commit/a13901760d3b45a34a31b3aa97b6e093da478ffe))
+
 ## [1.7.3](https://github.com/forbiddenlink/pollyglot/compare/v1.7.2...v1.7.3) (2026-12-31)
 
 
